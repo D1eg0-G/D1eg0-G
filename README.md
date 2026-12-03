@@ -3,7 +3,7 @@
   <p>
     Estudiante de Ingeniería en Informática | Desarrollando con <b>Python</b>, <b>PostgreSQL</b> y <b>React</b>
   </p>
-
+<!--
   <p>
     <a href="https://linkedin.com/in/TU_USUARIO" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -12,6 +12,7 @@
       <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
+   -->
 </div>
 
 ---
