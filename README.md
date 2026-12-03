@@ -39,11 +39,11 @@ Me enfoco en entender cómo se conectan las piezas de una aplicación desde la b
 ---
 
 ### Lo que he estado construyendo
-
+<!-- 
 - **[Nombre del Proyecto 1](https://github.com/TU_USUARIO/repo-1):** API REST con autenticación y gestión de datos (`Python` · `PostgreSQL`).
 - **[Nombre del Proyecto 2](https://github.com/TU_USUARIO/repo-2):** Interfaz web conectada a servicios backend (`React`).
 - **[Nombre del Proyecto 3](https://github.com/TU_USUARIO/repo-3):** Proyecto académico de modelado y carga de datos (`SQL` · `ETL`).
-
+-->
 ---
 
 <div align="center">
